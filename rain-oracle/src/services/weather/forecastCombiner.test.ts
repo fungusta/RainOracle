@@ -14,6 +14,8 @@ describe("combineWeatherForecasts", () => {
     humidity: 75,
     rain: 0.5,
     pop: 0.65,
+    condition: "Rain",
+    description: "light rain",
   };
 
   describe("with Gov2HourForecast", () => {
